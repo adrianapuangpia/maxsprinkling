@@ -1,5 +1,9 @@
+
 .App {
   text-align: center;
+  padding: 2rem;
+  background: #f7f7f7;
+  min-height: 100vh;
 }
 
 .App-logo {
@@ -24,8 +28,28 @@
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.gallery-item {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-item img {
+  max-width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
 }
 
 @keyframes App-logo-spin {
